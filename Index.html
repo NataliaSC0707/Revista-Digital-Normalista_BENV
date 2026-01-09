@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revista Digital Normalista BENV</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f1f8;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #6a1b9a, #8e24aa);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+    nav {
+      background-color: #4a148c;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 2rem;
+      color: #4a148c;
+      margin-bottom: 20px;
+      position: relative;
+      display: inline-block;
+      padding-bottom: 10px;
+    }
+    h2::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 60%;
+      height: 4px;
+      background: linear-gradient(90deg, #6a1b9a, #ba68c8);
+      border-radius: 2px;
+    }
+    h3 {
+      margin-top: 0;
+      color: #6a1b9a;
+      position: relative;
+      padding-left: 12px;
+    }
+    h3::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 6px;
+      height: 6px;
+      background-color: #8e24aa;
+      border-radius: 50%;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      transition: transform 0.4s ease, filter 0.4s ease;
+    }
+    .card:hover img {
+      transform: scale(1.08);
+      filter: brightness(0.9);
+    }
+    .card-content {
+      padding: 20px;
+    }
+    .card-content h3 {
+      margin-top: 0;
+      color: #6a1b9a;
+    }
+    footer {
+      background-color: #311b92;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div style="display:flex; align-items:center; justify-content:center; gap:20px; flex-wrap:wrap;">
+      <img src="https://benv.edu.mx/wp-content/uploads/2025/01/Escudo-Oficial-copy.png" alt="Escudo oficial BENV" style="height:90px; width:auto;" />
+      <div>
+        <h1 style="margin:0;">Revista Digital Normalista BENV</h1>
+        <p style="margin-top:10px;">Portafolio de evidencias | Tecnologías Digitales para el Aprendizaje y la Enseñanza</p>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#revista">La revista</a>
+    <a href="#linea-editorial">Línea editorial</a>
+    <a href="#anuncios">Anuncios</a>
+    <a href="#otras-secciones">Otras secciones</a>
+    <a href="#noticias">Noticias</a>
+    <a href="#proximo">Próximo número</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bienvenidos</h2>
+    <p>
+      Esta página representa el espacio digital oficial de nuestra revista académica, elaborada por estudiantes de la Benemérita Escuela Normal Veracruzana como parte del curso Tecnologías Digitales para el Aprendizaje y la Enseñanza. Aquí se comparten reflexiones, evidencias y experiencias formativas que fortalecen nuestra identidad docente.
+    </p>
+  </section>
+
+  <section id="revista">
+    <h2>Contenido de la revista</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="Aula escolar" />
+        <div class="card-content">
+          <h3>Prácticas docentes</h3>
+          <p>Recorridos pedagógicos y experiencias formativas en contextos educativos reales.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" alt="Tecnología educativa" />
+        <div class="card-content">
+          <h3>Tecnologías digitales</h3>
+          <p>Uso pedagógico, crítico y creativo de herramientas digitales en la formación docente.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" alt="Trabajo colaborativo" />
+        <div class="card-content">
+          <h3>Trabajo colaborativo</h3>
+          <p>Reflexiones colectivas que fortalecen la construcción de una comunidad de aprendizaje.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipo">
+    <h2>Equipo editorial</h2>
+    <p>
+      La revista fue elaborada de manera colaborativa por estudiantes de la Licenciatura en Educación Primaria de la Benemérita Escuela Normal Veracruzana.
+    </p>
+    <div class="card-grid">
+      <div class="card">
+        <img src="Keyra.jpeg" alt="Integrante del equipo" />
+        <div class="card-content"><h3>Keyra Angelique Meyran Montes</h3></div>
+      </div>
+      <div class="card">
+        <img src="Andrea.jpeg" alt="Integrante del equipo" />
+        <div class="card-content"><h3>Andrea Román Ávila</h3></div>
+      </div>
+      <div class="card">
+        <img src="Marlene.jpeg" alt="Integrante del equipo" />
+        <div class="card-content"><h3>Marlene Valeria Salazar Maya</h3></div>
+      </div>
+      <div class="card">
+        <img src="Natalia.jpeg" alt="Integrante del equipo" />
+        <div class="card-content"><h3>Natalia Sánchez Cruz</h3></div>
+      </div>
+      <div class="card">
+        <img src="Marcelo.jpeg" alt="Integrante del equipo" />
+        <div class="card-content"><h3>Jesús Marcelo Durán Morales</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Puedes conocer más sobre la Benemérita Escuela Normal Veracruzana y sus proyectos académicos a través de sus medios oficiales:</p>
+    <ul>
+      <li><strong>Instagram:</strong> @benemeritabenv</li>
+      <li><strong>Sitio web:</strong> <a href="https://benv.edu.mx" target="_blank">https://benv.edu.mx</a></li>
+      <li><strong>Facebook:</strong> <a href="https://www.facebook.com/BENVoficial" target="_blank">BENV oficial</a></li>
+    </ul>
+  </section>
+
+<section id="linea-editorial">
+  <h2>Línea editorial</h2>
+  <p>
+    La <strong>Revista Digital Normalista BENV</strong> es un espacio académico y formativo que difunde producciones estudiantiles, reflexiones pedagógicas, evidencias de aprendizaje y contenidos creativos relacionados con la formación inicial docente. Su línea editorial se fundamenta en el compromiso con la educación pública, la reflexión crítica, el trabajo colaborativo y el uso ético y pedagógico de las tecnologías digitales.
+  </p>
+  <p>
+    En este espacio se integran artículos académicos, experiencias de práctica docente, anuncios institucionales, contenidos informativos y secciones creativas, reconociendo la diversidad de miradas y propuestas que fortalecen la identidad normalista.
+  </p>
+</section>
+
+<section id="anuncios">
+  <h2>Anuncios de la revista</h2>
+  <p>
+    Esta sección está destinada a la difusión de anuncios, comunicados, recomendaciones, frases formativas y contenidos informativos relacionados con la vida académica, cultural y social de la comunidad normalista.
+  </p>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-content">
+        <h3>Compromiso con la formación normalista</h3>
+        <p>La formación en las Escuelas Normales fortalece la educación pública y el papel social del magisterio.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-content">
+        <h3>Tecnologías digitales y docencia</h3>
+        <p>El uso crítico de herramientas digitales impulsa prácticas educativas inclusivas y significativas.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-content">
+        <h3>Espacio abierto a la comunidad</h3>
+        <p>Este espacio permite compartir avisos, mensajes y contenidos de interés para la comunidad normalista.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="otras-secciones">
+  <h2>Otras secciones</h2>
+  <p>
+    La revista cuenta con secciones adicionales que se integran para enriquecer el formato editorial y ampliar los contenidos presentados.
+  </p>
+  <ul>
+    <li>Contenido creativo y visual</li>
+    <li>Recomendaciones académicas</li>
+    <li>Participaciones de la comunidad normalista</li>
+  </ul>
+</section>
+
+<section id="noticias">
+  <h2>Noticias educativas</h2>
+  <p>
+    En esta sección se comparten notas breves sobre temas educativos, culturales y sociales de interés para la comunidad normalista, con el objetivo de ampliar la mirada sobre el contexto educativo actual.
+  </p>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-content">
+        <h3>Educación y tecnología</h3>
+        <p>Las tecnologías digitales continúan transformando los procesos de enseñanza y aprendizaje en distintos contextos educativos.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-content">
+        <h3>Formación docente</h3>
+        <p>La formación inicial docente enfrenta nuevos retos ante los cambios sociales y educativos del entorno actual.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contenido">
+  <h2>¿Qué encontrarás en esta edición?</h2>
+  <ul>
+    <li>Evidencias del curso Tecnologías Digitales para el Aprendizaje y la Enseñanza</li>
+    <li>Recorridos pedagógicos y reflexiones de práctica docente</li>
+    <li>Artículos correspondientes a los distintos cursos del semestre</li>
+    <li>Reflexiones finales vinculadas al perfil de egreso</li>
+  </ul>
+</section>
+
+<section id="proximo">
+  <h2>Próximo número</h2>
+  <p>En la siguiente edición se abordarán nuevas experiencias de práctica docente, el uso de recursos digitales en contextos escolares reales y reflexiones sobre la formación inicial docente.</p>
+</section>
+
+<footer>
+    <p>Benemérita Escuela Normal Veracruzana | Revista Digital | 2026</p>
+  </footer>
+
+</body>
+</html>
